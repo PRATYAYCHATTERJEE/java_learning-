@@ -6,7 +6,6 @@ public class AP_1_3_5 {
         int firstTerm = 1; // First term of the series
         int commonDifference = 2; // Common difference between terms
 
-        System.out.println("The first " + n + " terms of the series are:");
         }
     }
 }
